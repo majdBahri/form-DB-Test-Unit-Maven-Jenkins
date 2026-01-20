@@ -8,6 +8,15 @@
     <artifactId>tutorielJunkes</artifactId>
     <version>1.0-SNAPSHOT</version>
     <dependencies>
+
+        <!-- JUnit 5 -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.0</version>
+            <scope>test</scope>
+        </dependency>
+
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
@@ -15,7 +24,23 @@
         </dependency>
 
     </dependencies>
-
+    <!--build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.plugings</groupId>
+                <artifactId>maven-jar-pluging</artifactId>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass> org.onsa.view.MainFrame</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+                <version></version>
+            </groupId>
+            </plugin>
+        </plugins>
+    </build-->
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
